@@ -1,4 +1,4 @@
-# Business Analytics & Interactive Data Visualization
+# Retail Multi-Domain & Interactive Data Visualization
 **Reese (Reezy) Hudson** | Python portfolio project
 
 ## Overview
