@@ -1,0 +1,1 @@
+Place the four original CSVs here, removing the download suffix (1): sales_monthly.csv, tips_small.csv, penguins_small.csv, time_series.csv. Redistribution rights and original provenance are unverified. Raw files are excluded.
